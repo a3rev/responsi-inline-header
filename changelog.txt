@@ -1,5 +1,10 @@
 *** Responsi Inline Header Changelog ***
 
+= 1.2.1 - 2026/12/28 =
+* This maintenance release tightens how the Customizer settings are previewed and saved and how the header animation is printed.
+* Tweak - Customizer: save the sanitized values, use posted values only in the Customizer preview, escape closing style tags in the header stylesheet
+* Fix - Escape and quote the header animation attributes, so the chosen animation, delay and duration apply
+
 = 1.2.0 - 2022/12/14 =
 * This feature release is a performance release as it removes the font-awesome Lib and replaces it with SVG icons.
 * Feature - Replace font-awesome icons with SVGs
