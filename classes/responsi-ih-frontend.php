@@ -145,8 +145,8 @@ if (!function_exists('responsi_ih_frontend')) {
 
         if (false !== $responsi_ih_animation) {
             $animation_class = ' '.$responsi_ih_animation['class'];
-            $animation_data = ' data-animation="'.$responsi_ih_animation['data'].'"';
-            $animation_style = ' style="'.$responsi_ih_animation['style'].'"';
+            $animation_data = ' data-animation="'.esc_attr($responsi_ih_animation['data']).'"';
+            $animation_style = ' style="'.esc_attr($responsi_ih_animation['style']).'"';
         }
 
         $responsi_ih_position = isset($responsi_options_ih['responsi_ih_position']) ? $responsi_options_ih['responsi_ih_position'] : 'false';
@@ -161,7 +161,7 @@ if (!function_exists('responsi_ih_frontend')) {
         ?>
         <div id="ih-layout" class="ih-layout ih-clearfix<?php echo esc_attr($ih_sticky);?><?php echo esc_attr($_ih_mobile_scroll).esc_attr($_ih_tablet_scroll);?>">
             <div id="ih-ctn" class="ih-ctn ih-clearfix ih-header<?php echo esc_attr($_ih_mobile_scroll).esc_attr($_ih_tablet_scroll);?>">
-                <div id="ih-wrap" class="ih-clearfix ih-animation <?php echo esc_attr($animation_class);?>"<?php echo esc_attr($animation_data) . esc_attr($animation_style);?>>
+                <div id="ih-wrap" class="ih-clearfix ih-animation <?php echo esc_attr($animation_class);?>"<?php echo $animation_data . $animation_style;?>>
                     <div id="ih-wide" class="ih-wide ih-clearfix<?php echo esc_attr($custom_width_class);?>">
                         <div id="ih-content-wrap" class="ih-content-wrap ih-clearfix ih-column-<?php echo esc_attr($_ih_column);?>">
                             <div id="ih-content" class="ih-content ih-tablet-<?php echo esc_attr($responsi_ih_tablet);?> ih-mobile-<?php echo esc_attr($responsi_ih_mobile);?>">
